@@ -1,0 +1,7 @@
+Name: Publisher
+Id: g=da972b2e2368ec1c464b91f2edf3872c
+Type: FolderType
+Children:
+- Name: TankLevel
+  Type: BaseDataVariableType
+  DataType: Float
